@@ -249,6 +249,9 @@ to instantiate an interface for connection with that server.
 #### 🚀 New Features & Major Changes
 - Update to Java 21
 
+#### ⚙️ Internal changes & bugfixes
+- Fixes for the GitHub Workflows
+
 ### 1.1.0
 
 #### 🚀 New Features & Major Changes
