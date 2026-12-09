@@ -248,6 +248,8 @@ to instantiate an interface for connection with that server.
 
 #### 🚀 New Features & Major Changes
 - Update to Java 21
+- Update to Fa³st Service version 2.0
+- Update to AAS4J version 3
 
 ### 1.1.0
 
