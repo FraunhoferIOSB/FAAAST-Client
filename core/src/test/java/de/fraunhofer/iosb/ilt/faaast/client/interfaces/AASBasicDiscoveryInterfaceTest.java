@@ -14,9 +14,6 @@
  */
 package de.fraunhofer.iosb.ilt.faaast.client.interfaces;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
-import com.fasterxml.jackson.databind.JsonNode;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import de.fraunhofer.iosb.ilt.faaast.client.exception.ClientException;
 import de.fraunhofer.iosb.ilt.faaast.client.exception.ConnectivityException;
 import de.fraunhofer.iosb.ilt.faaast.client.exception.StatusCodeException;
@@ -42,6 +39,8 @@ import java.util.List;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotEquals;
+import tools.jackson.databind.JsonNode;
+import tools.jackson.databind.ObjectMapper;
 
 
 public class AASBasicDiscoveryInterfaceTest {
@@ -61,7 +60,7 @@ public class AASBasicDiscoveryInterfaceTest {
 
 
     @Test
-    public void testLookupByAssetLink() throws SerializationException, InterruptedException, ClientException, UnsupportedModifierException, JsonProcessingException {
+    public void testLookupByAssetLink() throws SerializationException, InterruptedException, ClientException, UnsupportedModifierException {
         List<String> aasIdList = new ArrayList<>();
         aasIdList.add("aasI1");
         aasIdList.add("aasI2");
