@@ -49,7 +49,7 @@
         <url>https://github.com/FraunhoferIOSB/FAAAST-Client/issues</url>
     </issueManagement>
     <properties>
-        <aas4j.version>3.0.1</aas4j.version>
+        <aas4j.version>3.0.2</aas4j.version>
         <checkstyle.version>14.5.0</checkstyle.version>
         <commons.fileupload.version>1.6.0</commons.fileupload.version>
         <faaast.service.version>2.0.0</faaast.service.version>
